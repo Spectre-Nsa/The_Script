@@ -1,0 +1,35 @@
+
+#Sorry for the run-on sentances, my english book is crying right now. 
+
+#Some functions of the script can have a lot of visual "bloat",  these usually have a diagnostic(except some like user auditing) at the bottom of the function and you normally only want to pay attention
+# to the failed parts of the function, which further info on those on are located where they appear in the function output, highlighted as a red or non-red [FAIL].
+
+# Os and application updates, and clam av are placeholders currently.
+
+!# Most of all is to stay calm and don't be afraid to mess up with using the script, this competition is for all of us to learn, remember what Mr. Gaunt said about the unicorns lol
+
+# Underneath are the preliminary steps for the script.
+
+1: After forensics, run user auditing's set temporary password for all accounts first(2 manage users and group memberships > 8 set shared temporary password).
+ 
+2: Fixing the software sources(gui then manual checking for all distros) then doing a full update/upgrade manually until we add updating functionality.
+
+(2.5): If updates are taking a while, user auditing is one of the few that won't break itself or the updates while the system is updating.
+
+3: Defensive countermeasures needs to be ran next(yes to both ufw prompts, when the function prompts you for the critical services, Check if the critical services
+are the types that need to be allowed in the firewall, and have your ai analyze the defensive
+countermeasures.sh file, it will tell you how to format the critical service for the prompt, whether by name or port number (eg. tcp/22). Multiple services can be entered,
+pressing enter on a blank prompt is how you finish)
+
+4: Rest of the script order is free game.
+
+
+#------1: This stops passwords being messed up by the other functions of the script,
+#and safeguards against the password policys forcing an admin password that actually doesn't match the readme(happened once and was traumatizing enough for me lol)
+
+#------2: Some of the functions(ex. account policies) need to download or update functions
+
+#------3: Defensive countermeasures prompts to factory reset the ufw (a firewall built into linux), which
+#is good practice, but will overwrite any explicit firewall allow/deny's that functions like account or local policies will set. 
+
+
